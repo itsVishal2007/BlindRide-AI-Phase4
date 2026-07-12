@@ -1,0 +1,479 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "BlindRide",
+  "@appTitle": {
+    "description": "The application title shown in the OS task switcher"
+  },
+
+  "splashTagline": "Your ride, on time, every time.",
+  "@splashTagline": {
+    "description": "Tagline shown on the splash screen"
+  },
+
+  "homeGreeting": "Hello, {name}!",
+  "@homeGreeting": {
+    "description": "Greeting shown on the home screen",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Arun"
+      }
+    }
+  },
+
+  "homeWhereTo": "Where would you like to go?",
+  "@homeWhereTo": {
+    "description": "Prompt asking the rider for a destination"
+  },
+
+  "homeSearchDestination": "Search destination",
+  "@homeSearchDestination": {
+    "description": "Hint text for the destination search field"
+  },
+
+  "homeBookRide": "Book a ride",
+  "@homeBookRide": {
+    "description": "Primary call-to-action button label"
+  },
+
+  "homeRecentRides": "Recent rides",
+  "@homeRecentRides": {
+    "description": "Section title for recent ride history"
+  },
+
+  "homeNoRecentRides": "You have no recent rides yet.",
+  "@homeNoRecentRides": {
+    "description": "Empty state message when there is no ride history"
+  },
+
+  "homeWelcomeSpoken": "Home screen. Book a ride, view your rides, emergency S O S, speak instructions, or settings.",
+  "@homeWelcomeSpoken": {
+    "description": "Spoken announcement when the home screen opens"
+  },
+
+  "homeCardBookRide": "Book Ride",
+  "@homeCardBookRide": { "description": "Home screen card label" },
+  "homeCardBookRideHint": "Double tap to book a new ride",
+  "@homeCardBookRideHint": { "description": "Accessibility hint for the Book Ride card" },
+
+  "homeCardMyRides": "My Rides",
+  "@homeCardMyRides": { "description": "Home screen card label" },
+  "homeCardMyRidesHint": "Double tap to view your ride history",
+  "@homeCardMyRidesHint": { "description": "Accessibility hint for the My Rides card" },
+
+  "homeCardSos": "Emergency SOS",
+  "@homeCardSos": { "description": "Home screen card label" },
+  "homeCardSosHint": "Double tap to send an emergency alert",
+  "@homeCardSosHint": { "description": "Accessibility hint for the Emergency SOS card" },
+
+  "homeCardSpeakInstructions": "Speak Instructions",
+  "@homeCardSpeakInstructions": { "description": "Home screen card label" },
+  "homeCardSpeakInstructionsHint": "Double tap to hear how to use this app",
+  "@homeCardSpeakInstructionsHint": { "description": "Accessibility hint for the Speak Instructions card" },
+
+  "homeCardSettings": "Settings",
+  "@homeCardSettings": { "description": "Home screen card label" },
+  "homeCardSettingsHint": "Double tap to open language and accessibility settings",
+  "@homeCardSettingsHint": { "description": "Accessibility hint for the Settings card" },
+
+  "navHome": "Home",
+  "@navHome": {
+    "description": "Bottom navigation label for the home tab"
+  },
+
+  "navRides": "Rides",
+  "@navRides": {
+    "description": "Bottom navigation label for the rides tab"
+  },
+
+  "navProfile": "Profile",
+  "@navProfile": {
+    "description": "Bottom navigation label for the profile tab"
+  },
+
+  "authLoginTitle": "Welcome back",
+  "@authLoginTitle": {
+    "description": "Title shown on the login screen"
+  },
+
+  "authLoginSubtitle": "Log in to continue booking rides.",
+  "@authLoginSubtitle": {
+    "description": "Subtitle shown on the login screen"
+  },
+
+  "authPhoneLabel": "Phone number",
+  "@authPhoneLabel": {
+    "description": "Label for the phone number field"
+  },
+
+  "authContinue": "Continue",
+  "@authContinue": {
+    "description": "Continue button label on auth screens"
+  },
+
+  "authVoicePrompt": "Say or type your 10 digit phone number, then tap continue.",
+  "@authVoicePrompt": { "description": "Spoken prompt on the voice login screen" },
+
+  "authMicIdle": "Tap the microphone to speak your phone number",
+  "@authMicIdle": { "description": "Label shown/spoken when the mic is idle" },
+
+  "authMicListening": "Listening... speak your phone number now",
+  "@authMicListening": { "description": "Label shown/spoken while the mic is listening" },
+
+  "authMicUnavailable": "Voice input is not available on this device. Please type your phone number.",
+  "@authMicUnavailable": { "description": "Spoken message when speech recognition is unavailable" },
+
+  "authPhoneInvalid": "Please enter a valid 10 digit Indian mobile number.",
+  "@authPhoneInvalid": { "description": "Spoken/shown message for an invalid phone number" },
+
+  "otpTitle": "Verify your number",
+  "@otpTitle": { "description": "App bar title on the OTP screen" },
+
+  "otpSubtitle": "Enter the 6 digit code sent to {phone}",
+  "@otpSubtitle": {
+    "description": "Subtitle on the OTP screen",
+    "placeholders": {
+      "phone": { "type": "String", "example": "9876543210" }
+    }
+  },
+
+  "otpDemoModeNotice": "Demo mode: Firebase is not configured yet. Use code 123456.",
+  "@otpDemoModeNotice": { "description": "Notice shown when running without Firebase" },
+
+  "otpBoxesSemanticLabel": "6 digit one time password entry",
+  "@otpBoxesSemanticLabel": { "description": "Accessibility label for the group of OTP boxes" },
+
+  "otpVerify": "Verify",
+  "@otpVerify": { "description": "Verify button label on the OTP screen" },
+
+  "otpIncomplete": "Please enter all 6 digits.",
+  "@otpIncomplete": { "description": "Validation message for an incomplete OTP" },
+
+  "otpIncorrect": "Incorrect code. Please try again.",
+  "@otpIncorrect": { "description": "Message shown/spoken when OTP verification fails" },
+
+  "otpSuccessSpoken": "Verified successfully. Opening your home screen.",
+  "@otpSuccessSpoken": { "description": "Spoken message on successful OTP verification" },
+
+  "bookRideTitle": "Book a ride",
+  "@bookRideTitle": { "description": "App bar title on the book ride screen" },
+  "bookRideSubtitle": "Say or type where you would like to go.",
+  "@bookRideSubtitle": { "description": "Spoken/shown prompt on the book ride screen" },
+  "bookRideDestinationLabel": "Destination",
+  "@bookRideDestinationLabel": { "description": "Label for the destination field" },
+  "bookRideConfirm": "Confirm ride",
+  "@bookRideConfirm": { "description": "Confirm button label on the book ride screen" },
+  "bookRideConfirmedSpoken": "Searching for a nearby driver for your ride.",
+  "@bookRideConfirmedSpoken": { "description": "Spoken confirmation after requesting a ride" },
+
+  "bookRidePickupLabel": "Pickup location",
+  "@bookRidePickupLabel": { "description": "Label for the auto-detected pickup location" },
+  "bookRideDetectingPickupSpoken": "Detecting your pickup location.",
+  "@bookRideDetectingPickupSpoken": { "description": "Spoken/shown message while pickup location is being detected" },
+  "bookRideDestinationHint": "e.g. Chennai Central, Anna Nagar",
+  "@bookRideDestinationHint": { "description": "Hint text for the destination field" },
+  "bookRideFindRides": "Find rides",
+  "@bookRideFindRides": { "description": "Button label to search rides for the typed destination" },
+  "bookRideDestinationSetSpoken": "Destination set to {destination}. Finding vehicles.",
+  "@bookRideDestinationSetSpoken": {
+    "description": "Spoken confirmation once a destination is chosen",
+    "placeholders": { "destination": { "type": "String", "example": "Chennai Central" } }
+  },
+  "bookRideSearchResultsSection": "Search results",
+  "@bookRideSearchResultsSection": { "description": "Section title for destination search results" },
+  "bookRideFavouritesSection": "Favourite locations",
+  "@bookRideFavouritesSection": { "description": "Section title for favourite locations" },
+  "bookRideRecentSection": "Recent locations",
+  "@bookRideRecentSection": { "description": "Section title for recent locations" },
+
+  "vehicleSelectTitle": "Choose a vehicle",
+  "@vehicleSelectTitle": { "description": "App bar title on the vehicle selection screen" },
+  "vehicleSelectSubtitle": "Choose a vehicle. Fares and arrival times are shown for each option.",
+  "@vehicleSelectSubtitle": { "description": "Spoken prompt on the vehicle selection screen" },
+  "vehicleSelectRouteLabel": "{pickup} to {destination}",
+  "@vehicleSelectRouteLabel": {
+    "description": "Shows the pickup and destination above the vehicle list",
+    "placeholders": {
+      "pickup": { "type": "String", "example": "Current location" },
+      "destination": { "type": "String", "example": "Chennai Central" }
+    }
+  },
+  "vehicleSelectedSpoken": "You selected {vehicle}. Estimated fare is {fare}.",
+  "@vehicleSelectedSpoken": {
+    "description": "Spoken announcement when a vehicle card is tapped",
+    "placeholders": {
+      "vehicle": { "type": "String", "example": "Bike" },
+      "fare": { "type": "String", "example": "\u20b9180" }
+    }
+  },
+  "vehicleSelectContinue": "Continue",
+  "@vehicleSelectContinue": { "description": "Continue button label on the vehicle selection screen" },
+
+  "confirmRideTitle": "Confirm ride",
+  "@confirmRideTitle": { "description": "App bar title on the confirm ride screen" },
+  "confirmRideTripSection": "Trip details",
+  "@confirmRideTripSection": { "description": "Section title for pickup/destination/vehicle/ETA" },
+  "confirmRideVehicleLabel": "Vehicle",
+  "@confirmRideVehicleLabel": { "description": "Label for the selected vehicle row" },
+  "confirmRideEtaLabel": "Estimated arrival",
+  "@confirmRideEtaLabel": { "description": "Label for the ETA row" },
+  "confirmRideEtaValue": "{minutes} minutes",
+  "@confirmRideEtaValue": {
+    "description": "Formatted ETA value in minutes",
+    "placeholders": { "minutes": { "type": "int", "example": "5" } }
+  },
+  "confirmRideFareSection": "Fare breakdown",
+  "@confirmRideFareSection": { "description": "Section title for the itemised fare breakdown" },
+  "confirmRideButton": "Confirm ride",
+  "@confirmRideButton": { "description": "Large primary button label on the confirm ride screen" },
+  "confirmRideSpoken": "You selected {vehicle}. Estimated fare is {fare}. Press Confirm Ride.",
+  "@confirmRideSpoken": {
+    "description": "Spoken announcement when the confirm ride screen opens",
+    "placeholders": {
+      "vehicle": { "type": "String", "example": "Bike" },
+      "fare": { "type": "String", "example": "\u20b9180" }
+    }
+  },
+
+  "searchDriverTitle": "Finding your driver",
+  "@searchDriverTitle": { "description": "App bar title on the search driver screen" },
+  "searchDriverSpoken": "Searching nearby drivers. Please wait.",
+  "@searchDriverSpoken": { "description": "Spoken/shown message while searching for a driver" },
+  "searchDriverWaitHint": "This usually takes a few seconds.",
+  "@searchDriverWaitHint": { "description": "Secondary hint shown below the searching message" },
+
+  "driverAssignedTitle": "Driver assigned",
+  "@driverAssignedTitle": { "description": "App bar title on the driver assigned screen" },
+  "driverAssignedSpoken": "Driver {name} has been assigned. Arriving in {minutes} minutes.",
+  "@driverAssignedSpoken": {
+    "description": "Spoken announcement when a driver is assigned",
+    "placeholders": {
+      "name": { "type": "String", "example": "Karthik R." },
+      "minutes": { "type": "int", "example": "5" }
+    }
+  },
+  "driverAssignedArrival": "Arriving in {minutes} minutes",
+  "@driverAssignedArrival": {
+    "description": "Shown arrival time on the driver assigned screen",
+    "placeholders": { "minutes": { "type": "int", "example": "5" } }
+  },
+  "driverAssignedCall": "Call",
+  "@driverAssignedCall": { "description": "Call button label" },
+  "driverAssignedChat": "Chat",
+  "@driverAssignedChat": { "description": "Chat button label" },
+  "driverAssignedCallDemoNotice": "Demo mode: calling is not connected yet.",
+  "@driverAssignedCallDemoNotice": { "description": "Snackbar shown when Call is tapped in this demo phase" },
+  "driverAssignedChatDemoNotice": "Demo mode: chat is not connected yet.",
+  "@driverAssignedChatDemoNotice": { "description": "Snackbar shown when Chat is tapped in this demo phase" },
+  "driverAssignedCancelRide": "Cancel ride",
+  "@driverAssignedCancelRide": { "description": "Cancel ride button label" },
+  "driverAssignedCancelConfirmTitle": "Cancel this ride?",
+  "@driverAssignedCancelConfirmTitle": { "description": "Title of the cancel-ride confirmation dialog" },
+  "driverAssignedCancelConfirmBody": "Your driver will be notified and this ride will be cancelled.",
+  "@driverAssignedCancelConfirmBody": { "description": "Body of the cancel-ride confirmation dialog" },
+  "driverAssignedCancelledSpoken": "Your ride has been cancelled.",
+  "@driverAssignedCancelledSpoken": { "description": "Spoken message after a ride is cancelled" },
+  "driverAssignedManageSection": "Manage this ride",
+  "@driverAssignedManageSection": { "description": "Section title for ride management actions" },
+  "driverAssignedEditRide": "Edit ride",
+  "@driverAssignedEditRide": { "description": "Edit ride list item" },
+  "driverAssignedChangeVehicle": "Change vehicle",
+  "@driverAssignedChangeVehicle": { "description": "Change vehicle list item" },
+  "driverAssignedRebookRide": "Rebook ride",
+  "@driverAssignedRebookRide": { "description": "Rebook ride list item" },
+
+  "sosTitle": "Emergency SOS",
+  "@sosTitle": { "description": "App bar title on the emergency SOS screen" },
+  "sosSubtitle": "Tap the large red button to alert your emergency contacts and BlindRide support.",
+  "@sosSubtitle": { "description": "Spoken/shown instruction on the SOS screen" },
+  "sosButtonLabel": "Send emergency alert",
+  "@sosButtonLabel": { "description": "Accessibility label for the SOS button" },
+  "sosConfirmSpoken": "Emergency alert sent. Help is on the way.",
+  "@sosConfirmSpoken": { "description": "Spoken confirmation after sending an SOS alert" },
+  "sosCancel": "Cancel",
+  "@sosCancel": { "description": "Cancel button label on the SOS screen" },
+
+  "settingsTitle": "Settings",
+  "@settingsTitle": { "description": "App bar title on the settings screen" },
+  "settingsLanguageSection": "Language / மொழி",
+  "@settingsLanguageSection": { "description": "Section title for the language switcher" },
+  "settingsHighContrast": "High contrast mode",
+  "@settingsHighContrast": { "description": "Label for the high contrast toggle" },
+  "settingsReplayInstructions": "Replay app instructions",
+  "@settingsReplayInstructions": { "description": "Label for the replay instructions list item" },
+  "settingsReplayFullSpoken": "BlindRide lets you book a ride, view your rides, send an emergency alert, and change settings, all from the home screen. Tap any card to hear it and open it.",
+  "@settingsReplayFullSpoken": { "description": "Full spoken instructions replayed from Speak Instructions or Settings" },
+
+  "commonRetry": "Retry",
+  "@commonRetry": {
+    "description": "Generic retry button label"
+  },
+
+  "commonCancel": "Cancel",
+  "@commonCancel": {
+    "description": "Generic cancel button label"
+  },
+
+  "commonLoading": "Loading...",
+  "@commonLoading": {
+    "description": "Generic loading message"
+  },
+
+  "commonReplayInstructions": "Replay instructions",
+  "@commonReplayInstructions": {
+    "description": "Generic label for a button that replays a spoken instruction"
+  },
+
+  "firebaseNotConfigured": "Firebase is not configured yet. Add your project keys via --dart-define to enable live data.",
+  "@firebaseNotConfigured": {
+    "description": "Message shown when Firebase environment variables are missing"
+  },
+
+  "driverAssignedTrackRide": "Track ride live",
+  "@driverAssignedTrackRide": {
+    "description": "Button that opens the Phase 4 live tracking screen"
+  },
+
+  "liveTrackingTitle": "Track Your Ride",
+  "@liveTrackingTitle": { "description": "Live Tracking screen app bar title" },
+  "liveTrackingDistance": "Distance",
+  "@liveTrackingDistance": { "description": "Label for route distance" },
+  "liveTrackingEta": "Estimated time",
+  "@liveTrackingEta": { "description": "Label for route duration" },
+  "liveTrackingTraffic": "Traffic",
+  "@liveTrackingTraffic": { "description": "Label for current traffic level" },
+  "liveTrackingSurcharge": "Traffic surcharge",
+  "@liveTrackingSurcharge": { "description": "Label for the traffic surcharge amount" },
+  "liveTrackingUpdatedFare": "Updated fare",
+  "@liveTrackingUpdatedFare": { "description": "Label for the fare recalculated after a traffic change" },
+  "liveTrackingDriverEtaMinutes": "Driver arriving in {minutes} minutes",
+  "@liveTrackingDriverEtaMinutes": {
+    "description": "Live ETA countdown shown while the driver is approaching pickup",
+    "placeholders": { "minutes": { "type": "int", "example": "4" } }
+  },
+  "liveTrackingCall": "Call driver",
+  "@liveTrackingCall": { "description": "Button to call the driver from the tracking screen" },
+  "liveTrackingChat": "Chat with driver",
+  "@liveTrackingChat": { "description": "Button to open the chat screen" },
+  "liveTrackingSos": "Emergency SOS",
+  "@liveTrackingSos": { "description": "Button to open the SOS screen from the tracking screen" },
+  "liveTrackingFamilyTracking": "Family tracking",
+  "@liveTrackingFamilyTracking": { "description": "Button to open the family tracking screen" },
+  "liveTrackingCompletedTitle": "You've arrived!",
+  "@liveTrackingCompletedTitle": { "description": "Heading shown once a demo ride reaches Ride Completed" },
+  "liveTrackingCompletedBody": "Thanks for riding with BlindRide. Have a safe day.",
+  "@liveTrackingCompletedBody": { "description": "Body text shown once a demo ride reaches Ride Completed" },
+  "liveTrackingBackHome": "Back to Home",
+  "@liveTrackingBackHome": { "description": "Button on the ride-completed panel that returns to Home" },
+
+  "rideStateDriverSearching": "Looking for a driver",
+  "@rideStateDriverSearching": { "description": "Ride state label" },
+  "rideStateDriverAssigned": "Driver assigned",
+  "@rideStateDriverAssigned": { "description": "Ride state label" },
+  "rideStateDriverArriving": "Driver is on the way",
+  "@rideStateDriverArriving": { "description": "Ride state label" },
+  "rideStateDriverArrived": "Driver has arrived",
+  "@rideStateDriverArrived": { "description": "Ride state label" },
+  "rideStateRideStarted": "Ride started",
+  "@rideStateRideStarted": { "description": "Ride state label" },
+  "rideStateRideInProgress": "Ride in progress",
+  "@rideStateRideInProgress": { "description": "Ride state label" },
+  "rideStateNearDestination": "Near destination",
+  "@rideStateNearDestination": { "description": "Ride state label" },
+  "rideStateRideCompleted": "Ride completed",
+  "@rideStateRideCompleted": { "description": "Ride state label" },
+  "rideStateRideCancelled": "Ride cancelled",
+  "@rideStateRideCancelled": { "description": "Ride state label" },
+
+  "voiceDriverClose": "Your driver is 3 minutes away.",
+  "@voiceDriverClose": { "description": "Spoken alert when the driver is close to pickup" },
+  "voiceDriverArrived": "Your driver has arrived.",
+  "@voiceDriverArrived": { "description": "Spoken alert when the driver reaches pickup" },
+  "voiceRideStarted": "Your ride has started.",
+  "@voiceRideStarted": { "description": "Spoken alert when the ride begins" },
+  "voiceHalfway": "You are halfway to your destination.",
+  "@voiceHalfway": { "description": "Spoken alert at the midpoint of the ride" },
+  "voiceNearDestination": "You are near your destination.",
+  "@voiceNearDestination": { "description": "Spoken alert approaching the destination" },
+  "voiceRideCompleted": "You have reached your destination.",
+  "@voiceRideCompleted": { "description": "Spoken alert when the ride ends" },
+
+  "sosConfirmTitle": "Send emergency alert?",
+  "@sosConfirmTitle": { "description": "Confirmation dialog title before sending SOS" },
+  "sosConfirmBody": "This will notify your emergency contact and share your location. Only confirm if you need help.",
+  "@sosConfirmBody": { "description": "Confirmation dialog body before sending SOS" },
+  "sosConfirmYes": "Yes, send SOS",
+  "@sosConfirmYes": { "description": "Confirm button label in the SOS confirmation dialog" },
+  "sosSentSnackbar": "SOS alert sent to your emergency contact.",
+  "@sosSentSnackbar": { "description": "Spoken and visual confirmation once SOS has been sent" },
+  "sosContactsSection": "Emergency contacts",
+  "@sosContactsSection": { "description": "Section heading for the emergency contact list" },
+  "sosCallContact": "Call",
+  "@sosCallContact": { "description": "Button to call an emergency contact" },
+  "sosShareLocation": "Share my location",
+  "@sosShareLocation": { "description": "Button to share the rider's current location" },
+  "sosLocationCopied": "Location copied. Share it with someone you trust.",
+  "@sosLocationCopied": { "description": "Notice shown after the location text is copied to the clipboard" },
+  "sosShareRideDetails": "Share ride details",
+  "@sosShareRideDetails": { "description": "Button to share pickup, destination and driver details" },
+  "sosRideDetailsCopied": "Ride details copied to clipboard.",
+  "@sosRideDetailsCopied": { "description": "Notice shown after ride details are copied to the clipboard" },
+  "sosNoActiveRide": "You have no active ride to share right now.",
+  "@sosNoActiveRide": { "description": "Shown when Share ride details is tapped with no active ride" },
+  "sosOpenFamilyTracking": "Open family tracking",
+  "@sosOpenFamilyTracking": { "description": "Button linking to the family tracking screen from SOS" },
+  "sosDemoNotice": "Demo mode: no real call or message was sent.",
+  "@sosDemoNotice": { "description": "Clarifies that SOS actions are simulated in this build" },
+
+  "familyTrackingTitle": "Family Tracking",
+  "@familyTrackingTitle": { "description": "Family Tracking screen app bar title" },
+  "familyTrackingSubtitle": "Share this view with a family member so they can follow your ride.",
+  "@familyTrackingSubtitle": { "description": "Family Tracking screen intro text" },
+  "familyTrackingRiderLocation": "Rider location",
+  "@familyTrackingRiderLocation": { "description": "Label for the rider's current location row" },
+  "familyTrackingDriverSection": "Driver",
+  "@familyTrackingDriverSection": { "description": "Label for the driver details row" },
+  "familyTrackingStatus": "Ride status",
+  "@familyTrackingStatus": { "description": "Label for the current ride status row" },
+  "familyTrackingLastUpdated": "Last updated",
+  "@familyTrackingLastUpdated": { "description": "Label for the last-updated timestamp row" },
+  "familyTrackingNoRide": "No active ride right now. Once you book a ride, it will appear here.",
+  "@familyTrackingNoRide": { "description": "Empty state shown when there is no active ride to track" },
+  "familyTrackingShareLink": "Copy share link",
+  "@familyTrackingShareLink": { "description": "Button that copies a demo family-tracking link" },
+  "familyTrackingLinkCopied": "Share link copied to clipboard.",
+  "@familyTrackingLinkCopied": { "description": "Notice shown after the family tracking link is copied" },
+
+  "chatTitle": "Chat with driver",
+  "@chatTitle": { "description": "Chat screen app bar title" },
+  "chatNoDriver": "No driver assigned yet.",
+  "@chatNoDriver": { "description": "Shown in the chat screen when there is no active driver" },
+  "chatQuickWaiting": "I am waiting at the pickup point",
+  "@chatQuickWaiting": { "description": "Quick reply message" },
+  "chatQuickCallMe": "Please call me",
+  "@chatQuickCallMe": { "description": "Quick reply message" },
+  "chatQuickAccessibility": "I need accessibility assistance",
+  "@chatQuickAccessibility": { "description": "Quick reply message" },
+  "chatQuickCannotFind": "I cannot find the vehicle",
+  "@chatQuickCannotFind": { "description": "Quick reply message" },
+  "chatInputHint": "Type a message",
+  "@chatInputHint": { "description": "Hint text for the chat text field" },
+  "chatSend": "Send",
+  "@chatSend": { "description": "Send button label" },
+  "chatMessageSentSpoken": "Message sent.",
+  "@chatMessageSentSpoken": { "description": "Spoken confirmation after sending a chat message" },
+
+  "locationPermissionDenied": "Location permission denied. You can enter your pickup manually.",
+  "@locationPermissionDenied": { "description": "Shown when the rider declines the location permission prompt" },
+  "locationPermissionDeniedForever": "Location permission is permanently denied. Please enable it from system settings.",
+  "@locationPermissionDeniedForever": { "description": "Shown when location permission is permanently denied" },
+  "locationServiceDisabled": "Location services are turned off. Please enable GPS.",
+  "@locationServiceDisabled": { "description": "Shown when device location services are disabled" },
+  "locationTimeout": "Could not get your location in time. Using an approximate location instead.",
+  "@locationTimeout": { "description": "Shown when a GPS lookup times out" },
+  "locationManualPickup": "Enter pickup manually",
+  "@locationManualPickup": { "description": "Button offered alongside location errors" },
+  "locationFetching": "Getting your live location...",
+  "@locationFetching": { "description": "Loading message while GPS is being read" }
+}

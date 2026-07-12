@@ -1,0 +1,51 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <!-- Phase 2: voice login and speak-instructions features -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <!-- Phase 4: haptic feedback for SOS / ride-state confirmations -->
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <!--
+      Phase 4 note: calling the driver / emergency contacts uses a
+      `tel:` intent (see SosService.callContact), which does NOT need
+      CALL_PHONE. CALL_PHONE is deliberately NOT declared here so the
+      app never needs the sensitive "directly place calls" permission.
+    -->
+
+    <application
+        android:label="BlindRide"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme"
+              />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+        <!--
+          Phase 4: Google Maps Android SDK requires an API key here.
+          Replace YOUR_GOOGLE_MAPS_API_KEY_HERE with a real key to see
+          a live map on Android — see README_Phase4.md for setup steps.
+          Do NOT commit a real key to source control; this placeholder
+          is intentionally non-functional.
+        -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="YOUR_GOOGLE_MAPS_API_KEY_HERE" />
+    </application>
+</manifest>

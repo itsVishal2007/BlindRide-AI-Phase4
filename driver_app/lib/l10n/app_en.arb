@@ -1,0 +1,134 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "BlindRide Driver",
+  "@appTitle": {
+    "description": "The application title shown in the OS task switcher"
+  },
+
+  "splashTagline": "Drive. Earn. Repeat.",
+  "@splashTagline": {
+    "description": "Tagline shown on the splash screen"
+  },
+
+  "homeGreeting": "Hello, {name}!",
+  "@homeGreeting": {
+    "description": "Greeting shown on the home screen",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Karthik"
+      }
+    }
+  },
+
+  "homeGoOnline": "Go online",
+  "@homeGoOnline": {
+    "description": "Button label to start accepting ride requests"
+  },
+
+  "homeGoOffline": "Go offline",
+  "@homeGoOffline": {
+    "description": "Button label to stop accepting ride requests"
+  },
+
+  "homeStatusOnline": "You are online",
+  "@homeStatusOnline": {
+    "description": "Status message when the driver is accepting rides"
+  },
+
+  "homeStatusOffline": "You are offline",
+  "@homeStatusOffline": {
+    "description": "Status message when the driver is not accepting rides"
+  },
+
+  "homeTodayEarnings": "Today's earnings",
+  "@homeTodayEarnings": {
+    "description": "Section title for today's earnings summary"
+  },
+
+  "homeIncomingRequest": "Incoming ride request",
+  "@homeIncomingRequest": {
+    "description": "Title shown when a new ride request arrives"
+  },
+
+  "rideAccept": "Accept",
+  "@rideAccept": {
+    "description": "Button label to accept a ride request"
+  },
+
+  "rideDecline": "Decline",
+  "@rideDecline": {
+    "description": "Button label to decline a ride request"
+  },
+
+  "tripsEmpty": "You have no trips yet.",
+  "@tripsEmpty": {
+    "description": "Empty state message on the trips tab"
+  },
+
+  "earningsEmpty": "No earnings recorded yet.",
+  "@earningsEmpty": {
+    "description": "Empty state message on the earnings tab"
+  },
+
+  "navHome": "Home",
+  "@navHome": {
+    "description": "Bottom navigation label for the home tab"
+  },
+
+  "navTrips": "Trips",
+  "@navTrips": {
+    "description": "Bottom navigation label for the trips tab"
+  },
+
+  "navEarnings": "Earnings",
+  "@navEarnings": {
+    "description": "Bottom navigation label for the earnings tab"
+  },
+
+  "navProfile": "Profile",
+  "@navProfile": {
+    "description": "Bottom navigation label for the profile tab"
+  },
+
+  "authLoginTitle": "Driver login",
+  "@authLoginTitle": {
+    "description": "Title shown on the login screen"
+  },
+
+  "authLoginSubtitle": "Log in to start accepting rides.",
+  "@authLoginSubtitle": {
+    "description": "Subtitle shown on the login screen"
+  },
+
+  "authPhoneLabel": "Phone number",
+  "@authPhoneLabel": {
+    "description": "Label for the phone number field"
+  },
+
+  "authContinue": "Continue",
+  "@authContinue": {
+    "description": "Continue button label on auth screens"
+  },
+
+  "commonRetry": "Retry",
+  "@commonRetry": {
+    "description": "Generic retry button label"
+  },
+
+  "commonCancel": "Cancel",
+  "@commonCancel": {
+    "description": "Generic cancel button label"
+  },
+
+  "commonLoading": "Loading...",
+  "@commonLoading": {
+    "description": "Generic loading message"
+  },
+
+  "firebaseNotConfigured": "Firebase is not configured yet. Add your project keys via --dart-define to enable live data.",
+  "@firebaseNotConfigured": {
+    "description": "Message shown when Firebase environment variables are missing"
+  }
+}

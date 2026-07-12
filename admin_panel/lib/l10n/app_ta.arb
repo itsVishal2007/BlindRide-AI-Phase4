@@ -1,0 +1,26 @@
+{
+  "@@locale": "ta",
+
+  "appTitle": "BlindRide நிர்வாகம்",
+  "splashTagline": "BlindRide செயல்பாடுகளுக்கான கட்டுப்பாட்டு மையம்.",
+  "loginTitle": "நிர்வாகி உள்நுழைவு",
+  "loginSubtitle": "உங்கள் நிர்வாகி கணக்குடன் உள்நுழையவும்.",
+  "loginEmailLabel": "பணி மின்னஞ்சல்",
+  "loginPasswordLabel": "கடவுச்சொல்",
+  "loginButton": "உள்நுழை",
+  "navDashboard": "டாஷ்போர்டு",
+  "navUsers": "பயனர்கள்",
+  "navDrivers": "ஓட்டுநர்கள்",
+  "navRides": "பயணங்கள்",
+  "navSettings": "அமைப்புகள்",
+  "dashboardTitle": "மேலோட்டம்",
+  "dashboardTotalUsers": "மொத்த பயனர்கள்",
+  "dashboardTotalDrivers": "மொத்த ஓட்டுநர்கள்",
+  "dashboardActiveRides": "செயலில் உள்ள பயணங்கள்",
+  "dashboardCompletedToday": "இன்று முடிந்தவை",
+  "commonRetry": "மீண்டும் முயற்சிக்கவும்",
+  "commonCancel": "ரத்து செய்",
+  "commonLoading": "ஏற்றுகிறது...",
+  "commonSignOut": "வெளியேறு",
+  "firebaseNotConfigured": "Firebase இன்னும் கட்டமைக்கப்படவில்லை. நேரடித் தரவைப் பெற --dart-define மூலம் உங்கள் திட்ட விசைகளைச் சேர்க்கவும்."
+}

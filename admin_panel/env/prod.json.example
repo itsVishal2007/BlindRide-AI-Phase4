@@ -1,0 +1,12 @@
+{
+  "ENVIRONMENT": "prod",
+  "API_BASE_URL": "https://api.blindride.ai",
+  "FIREBASE_API_KEY": "",
+  "FIREBASE_APP_ID": "",
+  "FIREBASE_MESSAGING_SENDER_ID": "",
+  "FIREBASE_PROJECT_ID": "blindride-ai-prod",
+  "FIREBASE_STORAGE_BUCKET": "",
+  "FIREBASE_AUTH_DOMAIN": "",
+  "FIREBASE_IOS_BUNDLE_ID": "",
+  "MAPS_API_KEY": ""
+}

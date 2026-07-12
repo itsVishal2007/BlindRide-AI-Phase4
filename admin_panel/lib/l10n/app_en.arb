@@ -1,0 +1,113 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "BlindRide Admin",
+  "@appTitle": {
+    "description": "The application title shown in the browser tab"
+  },
+
+  "splashTagline": "Command centre for BlindRide operations.",
+  "@splashTagline": {
+    "description": "Tagline shown on the splash screen"
+  },
+
+  "loginTitle": "Admin sign in",
+  "@loginTitle": {
+    "description": "Title shown on the admin login screen"
+  },
+
+  "loginSubtitle": "Sign in with your administrator account.",
+  "@loginSubtitle": {
+    "description": "Subtitle shown on the admin login screen"
+  },
+
+  "loginEmailLabel": "Work email",
+  "@loginEmailLabel": {
+    "description": "Label for the email field on the login screen"
+  },
+
+  "loginPasswordLabel": "Password",
+  "@loginPasswordLabel": {
+    "description": "Label for the password field on the login screen"
+  },
+
+  "loginButton": "Sign in",
+  "@loginButton": {
+    "description": "Sign in button label"
+  },
+
+  "navDashboard": "Dashboard",
+  "@navDashboard": {
+    "description": "Sidebar navigation label for the dashboard"
+  },
+
+  "navUsers": "Users",
+  "@navUsers": {
+    "description": "Sidebar navigation label for the users section"
+  },
+
+  "navDrivers": "Drivers",
+  "@navDrivers": {
+    "description": "Sidebar navigation label for the drivers section"
+  },
+
+  "navRides": "Rides",
+  "@navRides": {
+    "description": "Sidebar navigation label for the rides section"
+  },
+
+  "navSettings": "Settings",
+  "@navSettings": {
+    "description": "Sidebar navigation label for the settings section"
+  },
+
+  "dashboardTitle": "Overview",
+  "@dashboardTitle": {
+    "description": "Dashboard page heading"
+  },
+
+  "dashboardTotalUsers": "Total users",
+  "@dashboardTotalUsers": {
+    "description": "Metric card label for total registered users"
+  },
+
+  "dashboardTotalDrivers": "Total drivers",
+  "@dashboardTotalDrivers": {
+    "description": "Metric card label for total registered drivers"
+  },
+
+  "dashboardActiveRides": "Active rides",
+  "@dashboardActiveRides": {
+    "description": "Metric card label for currently active rides"
+  },
+
+  "dashboardCompletedToday": "Completed today",
+  "@dashboardCompletedToday": {
+    "description": "Metric card label for rides completed today"
+  },
+
+  "commonRetry": "Retry",
+  "@commonRetry": {
+    "description": "Generic retry button label"
+  },
+
+  "commonCancel": "Cancel",
+  "@commonCancel": {
+    "description": "Generic cancel button label"
+  },
+
+  "commonLoading": "Loading...",
+  "@commonLoading": {
+    "description": "Generic loading message"
+  },
+
+  "commonSignOut": "Sign out",
+  "@commonSignOut": {
+    "description": "Sign out menu item label"
+  },
+
+  "firebaseNotConfigured": "Firebase is not configured yet. Add your project keys via --dart-define to enable live data.",
+  "@firebaseNotConfigured": {
+    "description": "Message shown when Firebase environment variables are missing"
+  }
+}
